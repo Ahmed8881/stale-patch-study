@@ -8,8 +8,8 @@ def git(repo, *args):
 
 
 def py_commits(repo, limit):
-    """Last `limit` first-parent, non-merge commits on HEAD that touch .py files, oldest first."""
-    shas = git(repo, "log", "--first-parent", "--no-merges", "--format=%H", f"-{limit}", "HEAD", "--", "*.py").split()
+    """Last `limit` first-parent commits (a merged PR counts as one patch) on HEAD that touch .py files, oldest first."""
+    shas = git(repo, "log", "--first-parent", "--format=%H", f"-{limit}", "HEAD", "--", "*.py").split()
     return shas[::-1]
 
 
