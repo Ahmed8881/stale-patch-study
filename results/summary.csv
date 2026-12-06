@@ -1,0 +1,16 @@
+repo,lag,patches,same_file,same_file_applies_cleanly,hidden,hidden_applies_cleanly,independent
+attrs,5,295,197,86,2,1,96
+attrs,20,280,252,80,1,0,27
+attrs,50,250,241,36,1,0,8
+click,5,295,225,32,0,0,70
+click,20,280,266,23,0,0,14
+click,50,250,248,15,0,0,2
+flask,5,295,212,48,0,0,83
+flask,20,280,263,41,1,0,16
+flask,50,250,247,16,0,0,3
+httpx,5,295,169,76,0,0,126
+httpx,20,280,254,70,0,0,26
+httpx,50,250,245,44,0,0,5
+requests,5,295,187,98,0,0,108
+requests,20,280,260,90,0,0,20
+requests,50,250,245,58,0,0,5

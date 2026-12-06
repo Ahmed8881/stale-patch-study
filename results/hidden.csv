@@ -1,0 +1,6 @@
+repo,lag,patch,names,applies_cleanly
+attrs,5,e458448ee4,field,True
+attrs,5,ce358ed0e6,field,False
+attrs,20,ce358ed0e6,field,False
+attrs,50,c5baf90dbc,deep_mapping define field,False
+flask,20,fdf5d11b51,route,False
